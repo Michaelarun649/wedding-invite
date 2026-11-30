@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arunmozhiselvan & Lizy Sindhuja – திருமண அழைப்பிதழ்</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBE9C6;--panel:#FFFAF0;--ink:#5B1226;--soft:#7A5560;--gold:#C9820A;--leaf:#2F7D4F;--red:#A3152D;--line:#EBD7AE;--btn-ink:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#240B14;--panel:#3A1320;--ink:#FBEFD9;--soft:#D8BFC0;--gold:#F0BE4A;--leaf:#5DBB84;--red:#E5546B;--line:#6A3A3F;--btn-ink:#2A0E16}}
+:root[data-theme="dark"]{--bg:#240B14;--panel:#3A1320;--ink:#FBEFD9;--soft:#D8BFC0;--gold:#F0BE4A;--leaf:#5DBB84;--red:#E5546B;--line:#6A3A3F;--btn-ink:#2A0E16}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;min-height:100vh;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='%23C9820A' fill-opacity='.22'%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3Ccircle cx='30' cy='21' r='4'/%3E%3Ccircle cx='30' cy='39' r='4'/%3E%3Ccircle cx='21' cy='30' r='4'/%3E%3Ccircle cx='39' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");color:var(--ink);font-family:"Noto Serif Tamil","Cormorant Garamond",Georgia,serif;line-height:1.7;text-align:center}
+main{max-width:520px;margin:12px auto;background:var(--panel);border:1px solid var(--gold);border-radius:18px;outline:1px solid var(--gold);outline-offset:-8px;padding:0 26px 8px;overflow:hidden;position:relative}
+.toran{display:block;width:calc(100% + 52px);margin:0 -26px;height:58px}
+.toran.bot{transform:scaleY(-1);margin-top:24px}
+.top{color:var(--soft);font-size:.95rem;margin:14px 0 0}
+.rings{width:84px;height:44px;margin:14px auto 0;display:block}
+.pair{display:flex;justify-content:center;align-items:center;gap:14px;margin:14px 0 10px}
+.ph{width:76px;height:76px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 0 4px var(--panel),0 0 0 5px var(--red);background:var(--panel);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.8rem;color:var(--gold);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.amp{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.8rem;color:var(--red)}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2rem,9vw,2.8rem);line-height:1.15;margin:8px 0 4px}
+h1 span{display:block}
+.ta-names{color:var(--soft);margin:0 0 26px}
+.date{border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:20px 0;margin:0 0 26px}
+.date .big{font-family:"Cormorant Garamond",serif;font-size:2.2rem;font-weight:600;color:var(--red);margin:0}
+.date p{margin:2px 0}
+.muh{color:var(--soft)}
+.muh b{color:var(--ink);font-weight:600}
+#cd{display:flex;justify-content:center;gap:10px;margin:0 0 30px}
+#cd div{min-width:64px;padding:10px 6px;border:1px solid var(--gold);border-radius:10px;background:var(--panel)}
+#cd b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.7rem;line-height:1.1;color:var(--red)}
+#cd small{color:var(--soft);font-size:.75rem}
+h2{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:600;margin:0 0 6px}
+.venue{margin:0 0 30px}
+.venue p{margin:2px 0;color:var(--soft)}
+.venue .nm{color:var(--ink);font-size:1.1rem;font-weight:600}
+.btn{display:inline-block;margin-top:16px;padding:12px 26px;border-radius:999px;background:var(--red);color:var(--btn-ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.msg{color:var(--soft);margin:0 0 6px}
+.mu{border:0;cursor:pointer;font-family:inherit;margin:10px 0 0;padding:8px 18px;font-size:.85rem}
+.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.3rem;color:var(--red);margin:16px 0 0}
+.cover{position:fixed;inset:0;z-index:10;background-color:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:24px;text-align:center;cursor:pointer;transition:opacity .6s}
+.cover.off{opacity:0;pointer-events:none}
+.cover .toran{position:absolute;top:0;left:0;width:100%;margin:0}
+.cover .cn{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(2rem,9vw,2.8rem);line-height:1.15;margin:10px 0 0}
+.cover .btn{border:0;font-family:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="cover" id="cv" role="button" tabindex="0" aria-label="அழைப்பிதழைத் திறக்க">
+<svg class="toran" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#t)"/></svg>
+<p class="top">🙏 திருமண அழைப்பிதழ்</p>
+<p class="cn">Arunmozhiselvan</p>
+<p class="cn" style="color:var(--red)">&amp; Lizy Sindhuja</p>
+<span class="btn">அழைப்பிதழைத் திறக்க தொடவும் 🎵</span>
+</div>
+<main>
+<svg class="toran" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true">
+<defs><pattern id="t" width="40" height="58" patternUnits="userSpaceOnUse">
+<path d="M0 6 Q20 16 40 6" fill="none" stroke="var(--gold)" stroke-width="2"/>
+<path d="M20 13 C11 26 11 42 20 56 C29 42 29 26 20 13Z" fill="var(--leaf)"/>
+<path d="M20 18 V50" stroke="var(--panel)" stroke-width="1" opacity=".6"/>
+<circle cx="0" cy="6" r="6" fill="var(--gold)"/><circle cx="40" cy="6" r="6" fill="var(--gold)"/>
+<circle cx="0" cy="6" r="2.5" fill="var(--red)"/><circle cx="40" cy="6" r="2.5" fill="var(--red)"/>
+</pattern></defs>
+<rect width="400" height="58" fill="url(#t)"/>
+</svg>
+<p class="top">🙏 திருமண அழைப்பிதழ்</p>
+<svg class="rings" viewBox="0 0 84 44" aria-hidden="true">
+<circle cx="32" cy="26" r="14" fill="none" stroke="var(--gold)" stroke-width="3.5"/>
+<circle cx="52" cy="26" r="14" fill="none" stroke="var(--red)" stroke-width="3.5"/>
+<path d="M32 6 L37 0 L42 6 L37 11Z" fill="var(--gold)" transform="translate(-5 0)"/>
+</svg>
+
+<div class="pair">
+<div class="ph" id="p1">A</div><div class="amp">&amp;</div><div class="ph" id="p2">L</div>
+</div>
+
+<h1><span>Arunmozhiselvan</span><span>&amp; Lizy Sindhuja</span></h1>
+<p class="ta-names">அருண்மொழிசெல்வன் &amp; லிசி சிந்துஜா</p>
+
+<section class="date">
+<p>அன்புடன் அழைக்கிறோம் 🙏</p>
+<p class="big">18 ஏப்ரல் 2027</p>
+<p>ஞாயிற்றுக்கிழமை</p>
+<p class="muh">முகூர்த்தம்: <b>HH:MM</b></p>
+</section>
+
+<div id="cd" aria-label="Countdown"></div>
+
+<section class="venue">
+<h2>திருமண மண்டபம்</h2>
+<p class="nm">Anusiya Mahal A/C</p>
+<p>Manamadurai - 630606</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=9.699827,78.455284" target="_blank" rel="noopener">Google Maps-ல் பார்க்க</a>
+</section>
+
+<p class="msg">நீங்கள் குடும்பத்தோடு வந்து எங்களை வாழ்த்த வேண்டும் என்று அன்புடன் கேட்டுக்கொள்கிறோம்.</p>
+<p class="msg">உங்கள் வருகையே எங்கள் மகிழ்ச்சி. அவசியம் வாருங்கள்! 💐</p>
+<p class="sign">Arunmozhiselvan &amp; Lizy Sindhuja</p>
+
+<svg class="toran bot" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#t)"/></svg>
+</main>
+<script>
+(function(){
+var t=new Date(2027,3,18,0,0,0).getTime(),el=document.getElementById("cd");
+function u(n,l){return '<div><b>'+n+'</b><small>'+l+'</small></div>'}
+function tick(){
+var d=t-Date.now();
+if(d<=0){el.innerHTML='<p style="font-size:1.3rem">Today is the day 🎉</p>';return}
+var days=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
+el.innerHTML=u(days,"நாட்கள்")+u(h,"மணி")+u(m,"நிமிடம்")}
+tick();setInterval(tick,30000)})();
+(function(){
+var c,on=false,tm,dr,i=0,ev=["pointerdown","touchend","keydown","click"];
+var F=[261.63,293.66,329.63,392,440,523.25];
+var S=[0,1,2,1,0,1,2,3,4,3,2,1,2,3,4,5,4,3,2,1,0,0,1,0];
+function n(f,t,d,v,ty){var o=c.createOscillator(),g=c.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+d+.05);return o}
+function step(){if(!on)return;if(c.state!=="running"){tm=setTimeout(step,420);return}n(F[S[i%S.length]],c.currentTime,.7,.16,"triangle");i++;tm=setTimeout(step,420)}
+function begin(){if(on)return;on=true;dr=n(130.81,c.currentTime,3600,.04,"sine");step()}
+function g(){c.resume().then(function(){if(c.state==="running"){begin();ev.forEach(function(e){document.removeEventListener(e,g)})}}).catch(function(){})}
+try{
+c=new(window.AudioContext||window.webkitAudioContext)();
+if(c.state==="running")begin();
+else{c.resume().then(function(){if(c.state==="running")begin()}).catch(function(){});ev.forEach(function(e){document.addEventListener(e,g,{passive:true})})}
+document.addEventListener("visibilitychange",function(){if(c){if(document.hidden)c.suspend();else c.resume()}});
+}catch(e){}
+})();
+</script>
+<script>
+(function(){var v=document.getElementById("cv");
+function o(){v.classList.add("off");v.setAttribute("aria-hidden","true")}
+v.addEventListener("click",o);
+v.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" ")o()})})();
+</script>
+</body>
+</html>
